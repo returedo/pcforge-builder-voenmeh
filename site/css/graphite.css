@@ -64,7 +64,6 @@ main .part img,.category-page .part img,main .guide img,main .detail img,#compar
  .tiles i{margin-bottom:6px}
 }
 
-/* Просмотр примера сборки */
 .example-summary{display:flex;align-items:center;gap:32px;background:var(--surface);border:1px solid var(--edge);border-radius:8px;margin:18px 0;padding:20px 24px}
 .example-summary div:first-child{flex:1}
 .example-summary :is(h2,p){margin:0}
@@ -105,7 +104,6 @@ main .part img,.category-page .part img,main .guide img,main .detail img,#compar
   .tiles a {font-size:12px}
 }
 
-/* Фильтры каталога */
 #filters .filter-actions {
   display:flex;
   align-items:center;
@@ -141,13 +139,11 @@ main .part img,.category-page .part img,main .guide img,main .detail img,#compar
   main .wrap.catalog {grid-template-columns:minmax(0,1fr)}
   main .wrap.catalog aside{padding:0 0 16px;border:0;border-bottom:1px solid var(--edge)}
 }
-/* Отдельная фотография процессора без маркировки */
 .mega-grid i.cpu-photo, .tiles i.cpu-photo {
   background:url("../images/nav-cpu-2023_4KK9.png") center center / 76% auto no-repeat;
   clip-path:inset(13.5% 22.1% 13.5% 22.1% round 2%);
 }
 
-/* Список фильтров с единым начертанием в браузерах */
 #filters .filter-menu {position:relative;margin:8px 0}
 #filters .filter-menu label {margin:0}
 #filters .filter-trigger, #filters .filter-menu [role=option] {
@@ -190,7 +186,6 @@ main .part img,.category-page .part img,main .guide img,main .detail img,#compar
  #example-status{text-align:center}
 }
 
-/* Карточки каталога на телефонах */
 @media (max-width:700px) {
   main .catalog table, main .catalog tbody {display:block;width:100%;min-width:0}
   main .catalog tbody tr {
@@ -238,7 +233,6 @@ main .part img,.category-page .part img,main .guide img,main .detail img,#compar
   }
 }
 
-/* Remove the shared sprite's original background without tinting the hardware. */
 :is(.mega-grid,.tiles) i:not(.cpu-photo,.memory-photo){filter:url(#tile-matte)}
 :root{accent-color:var(--amber)}
 ::selection{background:var(--amber);color:var(--base)}

@@ -1,4 +1,3 @@
-/* Палитра шапки */
 .forge-header{
  --top:var(--base); --bar:var(--layer); --panel:var(--surface); --tile:var(--raised);
  --line-menu:var(--edge); --accent:var(--amber); --side:4.7%;
@@ -36,7 +35,6 @@
  font-size:clamp(12px,.83vw,18px);min-height:clamp(127px,9.65vw,200px)
 }
 .forge-header .forge-dropdown .mega-grid a:is(:hover,:focus-visible){background:var(--tile);border-color:var(--accent);color:var(--accent)}
-/* Показываем только область каждой детали из предоставленного образца, 160 × 140. */
 .mega-grid i{display:block;width:77%;aspect-ratio:8/7;background:url('../images/menu-reference.png') no-repeat;background-size:1280% auto;margin:auto}
 .mega-grid span{margin:auto 0 0}
 .mega-inner section{margin:0 0 clamp(15px,1.1vw,26px);padding:0;background:none}

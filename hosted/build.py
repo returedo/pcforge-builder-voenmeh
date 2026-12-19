@@ -1,4 +1,3 @@
-"""Build Cloudflare Pages assets from the Docker site."""
 from pathlib import Path
 import hashlib, json, os, secrets, shutil
 base = Path(__file__).resolve().parent

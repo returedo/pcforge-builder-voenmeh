@@ -1,4 +1,3 @@
-"""Smoke test for a local PCForge instance. Uses only Python's standard library."""
 import json, os, urllib.request, http.cookiejar
 client = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
 def request(path, data=None, method=None):

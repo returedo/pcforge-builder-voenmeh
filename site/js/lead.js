@@ -20,7 +20,6 @@
    copy.style.transform = shift ? 'translateY('+shift+'px)' : '';
    children.forEach((el,i) => {
      const {gap,height} = bounds[i];
-     // Fade each line as the leading edge of the tiles crosses it.
      const start = Math.max(0,gap-height*.58);
      const t = clamp((shift-start)/Math.max(1,gap+height*.94-start));
      const fade = t*t*(3-2*t);

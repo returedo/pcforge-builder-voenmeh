@@ -1,5 +1,4 @@
 'use strict';
-// PDF 1.4 with one high-resolution JPEG per A4 sheet.
 function sheetsToPDF(images){
  const encoder=new TextEncoder(), chunks=[], offsets=[0];
  let size=0;

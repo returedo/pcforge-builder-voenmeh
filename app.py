@@ -30,7 +30,6 @@ def init():
         CREATE TABLE IF NOT EXISTS builds(id INTEGER PRIMARY KEY,user_id INTEGER NOT NULL REFERENCES users(id),name TEXT NOT NULL,created TEXT DEFAULT CURRENT_TIMESTAMP);
         CREATE TABLE IF NOT EXISTS build_items(build_id INTEGER REFERENCES builds(id) ON DELETE CASCADE,product_id INTEGER REFERENCES products(id),quantity INTEGER CHECK(quantity>0),PRIMARY KEY(build_id,product_id));
         CREATE TABLE IF NOT EXISTS feedback(id INTEGER PRIMARY KEY,name TEXT,email TEXT,message TEXT);''')
-        # Keep older saved records intact while excluding retired categories.
         c.execute("CREATE VIEW IF NOT EXISTS current_products AS SELECT * FROM products WHERE category NOT IN ('os','monitor','optical')")
         for p in catalog.values():
             c.execute('INSERT INTO products VALUES(:id,:name,:category,:label,:spec,:price,:image,:page,:brand,:watts) ON CONFLICT(id) DO UPDATE SET image=excluded.image,spec=excluded.spec,name=excluded.name,price=excluded.price,watts=excluded.watts,brand=excluded.brand',p)
