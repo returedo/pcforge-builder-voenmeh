@@ -1,0 +1,14 @@
+name: PCForge Docker
+on: [push, workflow_dispatch]
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cp .env.example .env
+      - run: docker compose up --build --wait --wait-timeout 120
+      - run: docker compose exec -T pcforge python check.py
+      - run: docker compose logs pcforge
+        if: failure()
+      - run: docker compose down
+        if: always()

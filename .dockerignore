@@ -1,0 +1,8 @@
+*
+!requirements.txt
+!app.py
+!check.py
+!products.json
+!site/
+!site/**
+

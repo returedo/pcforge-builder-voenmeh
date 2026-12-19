@@ -1,0 +1,7 @@
+CREATE TABLE users (id INTEGER PRIMARY KEY, name TEXT NOT NULL, email TEXT UNIQUE NOT NULL, salt TEXT NOT NULL, digest TEXT NOT NULL);
+--> statement-breakpoint
+CREATE TABLE sessions (token TEXT PRIMARY KEY, uid INTEGER NOT NULL REFERENCES users(id), expires INTEGER NOT NULL);
+--> statement-breakpoint
+CREATE TABLE builds (id INTEGER PRIMARY KEY, uid INTEGER NOT NULL REFERENCES users(id), name TEXT NOT NULL, items TEXT NOT NULL, created TEXT DEFAULT CURRENT_TIMESTAMP);
+--> statement-breakpoint
+CREATE TABLE feedback (id INTEGER PRIMARY KEY, name TEXT NOT NULL, email TEXT NOT NULL, message TEXT NOT NULL, created TEXT DEFAULT CURRENT_TIMESTAMP);

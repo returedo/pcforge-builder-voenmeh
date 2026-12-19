@@ -1,0 +1,1 @@
+CREATE TABLE favorites (uid INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE, product_id INTEGER NOT NULL, PRIMARY KEY(uid, product_id));

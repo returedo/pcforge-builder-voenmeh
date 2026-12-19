@@ -1,0 +1,15 @@
+services:
+  pcforge:
+    build: .
+    ports:
+      - "${BIND_ADDRESS:-127.0.0.1}:${PORT:-8000}:8000"
+    environment:
+      PCFORGE_DB: /data/pcforge.sqlite3
+      PCFORGE_SECURE: "${PCFORGE_SECURE:-0}"
+      DEMO_EMAIL: "${DEMO_EMAIL:-}"
+      DEMO_PASSWORD: "${DEMO_PASSWORD:-}"
+    volumes:
+      - database:/data
+    restart: unless-stopped
+volumes:
+  database:

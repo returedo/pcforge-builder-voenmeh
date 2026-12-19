@@ -1,0 +1,16 @@
+@font-face {
+  font-family: Montserrat;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/Montserrat_400Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: Montserrat;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/Montserrat_700Bold.ttf") format("truetype");
+}
+:root { --site-font: Montserrat, Arial, sans-serif; }
+body, button, input, textarea, select, option { font-family: var(--site-font); }

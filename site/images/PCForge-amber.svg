@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 304 302" width="304" height="302" role="img" aria-labelledby="title">
+  <title id="title">PCForge</title>
+  <path fill="#1c1b19" stroke="#f8f6f1" stroke-width="5" stroke-linejoin="miter"
+    d="M20 58 l72 -42 192 64 v164 l-72 42 -192 -64 Z"/>
+  <path fill="#f2b84b" d="M30 63.744 L93.145 26.923 L269.145 85.59 L210 120.092 V274.793 L30 214.793 Z"/>
+  <path fill="#e5e1d8" d="M222 127.744 L274 97.411 V238.256 L222 268.589 Z"/>
+</svg>
